@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124965989143",
+    "project_id": "pharmacylocator-ed1c4",
+    "storage_bucket": "pharmacylocator-ed1c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124965989143:android:03860a78be0ede96f46552",
+        "android_client_info": {
+          "package_name": "com.example.pharmacylocator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGyDfIpT3OYGazs3d98wHyt5GHGkjyiDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
